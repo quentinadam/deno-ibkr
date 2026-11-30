@@ -3,7 +3,7 @@
   "specifiers": {
     "jsr:@quentinadam/assert@~0.1.18": "0.1.18",
     "jsr:@quentinadam/uint8array-extension@~0.1.19": "0.1.19",
-    "jsr:@quentinadam/zod@~0.1.15": "0.1.15",
+    "jsr:@quentinadam/zod@~0.1.16": "0.1.16",
     "npm:typescript@^7.0.2": "7.0.2"
   },
   "jsr": {
@@ -16,8 +16,8 @@
         "jsr:@quentinadam/assert"
       ]
     },
-    "@quentinadam/zod@0.1.15": {
-      "integrity": "60b0dcd375db957e42a5406a91bd91d6785b4cc7f00457866f6ba145d0447d2e"
+    "@quentinadam/zod@0.1.16": {
+      "integrity": "1fd50481838bf8cc7e9aa43e8953e37ee38a2774282953c2daedb1b0f4f0bae9"
     }
   },
   "npm": {
@@ -152,7 +152,7 @@
     "dependencies": [
       "jsr:@quentinadam/assert@~0.1.18",
       "jsr:@quentinadam/uint8array-extension@~0.1.19",
-      "jsr:@quentinadam/zod@~0.1.15",
+      "jsr:@quentinadam/zod@~0.1.16",
       "npm:typescript@^7.0.2"
     ]
   }
